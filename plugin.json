@@ -1,0 +1,17 @@
+{
+  "name": "aut-imagemagick-sharp-asset-pipeline",
+  "displayName": "Batch Image Resizing, WebP/AVIF Conversion, and Watermarking (Tối ưu ảnh hàng loạt: đổi kích thước, chuyển WebP/AVIF và đóng Watermark)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aut-imagemagick-sharp-asset-pipeline",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Batch Image Resizing, WebP/AVIF Conversion, and Watermarking | Tối ưu ảnh hàng loạt: đổi kích thước, chuyển WebP/AVIF và đóng Watermark - Xây dựng pipeline xử lý ảnh hiệu năng cao",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply aut-imagemagick-sharp-asset-pipeline (Tối ưu ảnh hàng loạt: đổi kích thước, chuyển WebP/AVIF và đóng Watermark) to my current task",
+    "Validate inputs and checklist for aut-imagemagick-sharp-asset-pipeline"
+  ]
+}
